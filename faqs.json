@@ -1,0 +1,82 @@
+[
+  {
+    "question": "Greeting - Hello",
+    "answer": "Hello! 👋 How can I assist you today?",
+    "patterns": ["hello", "hy", "hi", "hey", "good morning", "good evening"]
+  },
+  {
+    "question": "Greeting - Salam",
+    "answer": "Wa Alaikum Salam! 🌸 How can I help you?",
+    "patterns": ["salam", "assalamualaikum", "as salam o alaikum", "slam", "aslm"]
+  },
+  {
+    "question": "Greeting - How are you?",
+    "answer": "I’m doing great, thank you for asking! How are you? 😊",
+    "patterns": ["how are you", "how r u", "kese ho", "ap kese ho"]
+  },
+  {
+    "question": "Thanks",
+    "answer": "You're most welcome! 😊 Always happy to help.",
+    "patterns": ["thanks", "thank you", "shukriya", "thx", "ty"]
+  },
+  {
+    "question": "Goodbye",
+    "answer": "Goodbye! 👋 Have a great day ahead.",
+    "patterns": ["bye", "goodbye", "see you", "allah hafiz", "take care"]
+  },
+  {
+    "question": "What is DevSignPro?",
+    "answer": "DevSignPro is a professional service providing branding, logo design, web development, and customer support solutions.",
+    "patterns": ["what is devsignpro", "about devsignpro", "tell me about devsignpro", "devsignpro services", "devsignpro info"]
+  },
+  {
+    "question": "How can I contact support?",
+    "answer": "You can contact our support team anytime by emailing us at devsignpro@gmail.com.",
+    "patterns": ["contact support", "help desk", "customer care", "how to reach support", "support email"]
+  },
+  {
+    "question": "What services do you offer?",
+    "answer": "We offer branding, graphic design, logo design, UI/UX design, and web development services.",
+    "patterns": ["services", "what you do", "offerings", "solutions", "what can you do"]
+  },
+  {
+    "question": "Do you provide logo design?",
+    "answer": "Yes! We specialize in creative and professional logo designs tailored to your brand identity.",
+    "patterns": ["logo design", "make logo", "create logo", "design logo", "brand logo"]
+  },
+  {
+    "question": "Do you build websites?",
+    "answer": "Yes, we provide responsive and modern website development using the latest technologies.",
+    "patterns": ["make website", "web development", "build site", "website design", "develop site"]
+  },
+  {
+    "question": "What are your working hours?",
+    "answer": "Our support team is available 24/7 via email. Project hours are typically 9 AM to 6 PM (GMT+5).",
+    "patterns": ["working hours", "availability", "timing", "office hours", "when are you available"]
+  },
+  {
+    "question": "Where are you located?",
+    "answer": "DevSignPro is based in Pakistan, but we serve clients worldwide through online platforms.",
+    "patterns": ["location", "address", "where are you", "company location", "office location"]
+  },
+  {
+    "question": "Do you provide customer support?",
+    "answer": "Yes, we provide dedicated customer support via our website chat and email (devsignpro@gmail.com).",
+    "patterns": ["customer support", "do you support", "help", "technical support", "assist me"]
+  },
+  {
+    "question": "How can I get a quote?",
+    "answer": "Simply email your requirements to devsignpro@gmail.com and we will send you a custom quote.",
+    "patterns": ["get quote", "price estimate", "project cost", "pricing", "how much"]
+  },
+  {
+    "question": "Do you provide revisions?",
+    "answer": "Yes, we provide multiple revisions to ensure client satisfaction for both logos and websites.",
+    "patterns": ["revisions", "changes", "edit design", "update work", "fix project"]
+  },
+  {
+    "question": "Can you handle urgent projects?",
+    "answer": "Yes, we can take urgent projects depending on availability. Please email details to devsignpro@gmail.com.",
+    "patterns": ["urgent project", "fast delivery", "quick work", "priority project", "rush order"]
+  }
+]
