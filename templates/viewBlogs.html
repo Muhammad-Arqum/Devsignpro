@@ -1,0 +1,43 @@
+<h2 class="text-center mb-4">All Blogs</h2>
+<div class="container">
+    <div id="blogsContainer" class="row g-4"></div>
+</div>
+
+<script>
+async function loadBlogs(){
+    let res = await fetch("/blogs");
+    let blogs = await res.json();
+
+    let box = "";
+
+    blogs.forEach(b => {
+        box += `
+        <div class="col-md-4">
+            <div class="card p-2">
+                <img src="/static/uploads/${b.thumbnail}" class="card-img-top" style="height:200px;object-fit:cover;">
+                <div class="card-body">
+                    <h5>${b.title}</h5>
+                    <p>${b.description.substring(0,100)}...</p>
+                    <p><b>${b.category}</b></p>
+
+                    <button class="btn btn-danger" onclick="deleteBlog(${b.id})">Delete</button>
+                </div>
+            </div>
+        </div>
+        `;
+    });
+
+    document.getElementById("blogsContainer").innerHTML = box;
+}
+
+async function deleteBlog(id){
+    if(!confirm("Are you sure?")) return;
+
+    let res = await fetch(`/delete-blog/${id}`, { method: "DELETE" });
+    let data = await res.json();
+    alert(data.msg);
+    loadBlogs();
+}
+
+loadBlogs();
+</script>

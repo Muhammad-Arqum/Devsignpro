@@ -1,0 +1,32 @@
+<form id="blogForm" enctype="multipart/form-data">
+    <input type="text" name="title" placeholder="Blog Title" required class="form-control mb-3">
+
+    <textarea name="description" placeholder="Blog Description" required class="form-control mb-3"></textarea>
+
+    <select name="category" class="form-select mb-3" required>
+        <option disabled selected>Select Category</option>
+        <option>Freelancing</option>
+        <option>Motivation</option>
+        <option>Others</option>
+    </select>
+
+    <input type="file" name="thumbnail" required class="form-control mb-3">
+
+    <button class="btn btn-primary">Add Blog</button>
+</form>
+
+<script>
+document.getElementById("blogForm").addEventListener("submit", async function(e){
+    e.preventDefault();
+
+    let data = new FormData(this);
+
+    let req = await fetch("/add-blog", {
+        method: "POST",
+        body: data
+    });
+
+    let res = await req.json();
+    alert(res.msg);
+});
+</script>
